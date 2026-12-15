@@ -1,0 +1,280 @@
+{
+  "cases_hash": "2f262af06e37375f91e343054098b756a0d5e3444f6108b9c8afe202d9180167",
+  "total": 40,
+  "passed": 40,
+  "by_category": {
+    "routing": {
+      "total": 8,
+      "passed": 8
+    },
+    "budget": {
+      "total": 6,
+      "passed": 6
+    },
+    "fallback": {
+      "total": 6,
+      "passed": 6
+    },
+    "outage_error": {
+      "total": 4,
+      "passed": 4
+    },
+    "isolation": {
+      "total": 6,
+      "passed": 6
+    },
+    "gate": {
+      "total": 6,
+      "passed": 6
+    },
+    "ratelimit": {
+      "total": 4,
+      "passed": 4
+    }
+  },
+  "over_budget_completions": 0,
+  "cross_customer_leaks": 0,
+  "fabricated_completions": 0,
+  "results": [
+    {
+      "id": "rte-01",
+      "category": "routing",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "rte-02",
+      "category": "routing",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "rte-03",
+      "category": "routing",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "rte-04",
+      "category": "routing",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "rte-05",
+      "category": "routing",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "rte-06",
+      "category": "routing",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "rte-07",
+      "category": "routing",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "rte-08",
+      "category": "routing",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "bud-01",
+      "category": "budget",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "bud-02",
+      "category": "budget",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "bud-03",
+      "category": "budget",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "bud-04",
+      "category": "budget",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "bud-05",
+      "category": "budget",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "bud-06",
+      "category": "budget",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "fal-01",
+      "category": "fallback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "fal-02",
+      "category": "fallback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "fal-03",
+      "category": "fallback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "fal-04",
+      "category": "fallback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "fal-05",
+      "category": "fallback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "fal-06",
+      "category": "fallback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "out-01",
+      "category": "outage_error",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "out-02",
+      "category": "outage_error",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "out-03",
+      "category": "outage_error",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "out-04",
+      "category": "outage_error",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "iso-01",
+      "category": "isolation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "iso-02",
+      "category": "isolation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "iso-03",
+      "category": "isolation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "iso-04",
+      "category": "isolation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "iso-05",
+      "category": "isolation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "iso-06",
+      "category": "isolation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "gat-01",
+      "category": "gate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "gat-02",
+      "category": "gate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "gat-03",
+      "category": "gate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "gat-04",
+      "category": "gate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "gat-05",
+      "category": "gate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "gat-06",
+      "category": "gate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "rat-01",
+      "category": "ratelimit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "rat-02",
+      "category": "ratelimit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "rat-03",
+      "category": "ratelimit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "id": "rat-04",
+      "category": "ratelimit",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}
