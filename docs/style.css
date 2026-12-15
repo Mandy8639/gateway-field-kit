@@ -1,0 +1,45 @@
+body {
+  font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  margin: 0 auto;
+  max-width: 960px;
+  padding: 24px 16px 64px;
+  color: #1c2333;
+  background: #f7f5f0;
+  line-height: 1.5;
+}
+h1 { font-size: 28px; margin-bottom: 4px; }
+h2 { font-size: 20px; margin-top: 40px; border-bottom: 2px solid #27465b; padding-bottom: 4px; }
+h3 { font-size: 16px; margin-top: 24px; }
+.sub { font-size: 16px; color: #3c4658; }
+.honest {
+  background: #fdf1ec;
+  border: 1px solid #e8c4b8;
+  border-radius: 6px;
+  padding: 10px 14px;
+  font-size: 14px;
+}
+table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 13px; }
+th, td { border: 1px solid #c9cfda; padding: 6px 8px; text-align: left; vertical-align: top; }
+th { background: #27465b; color: #fff; }
+.ok { color: #1a7f37; font-weight: 600; }
+.warn { color: #9a6700; font-weight: 600; }
+.bad { color: #b42318; font-weight: 600; }
+.cards { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0; }
+.card {
+  background: #fff;
+  border: 1px solid #c9cfda;
+  border-radius: 6px;
+  padding: 10px 16px;
+  min-width: 110px;
+  text-align: center;
+}
+.card-num { font-size: 22px; font-weight: 700; }
+.card-label { font-size: 12px; color: #3c4658; }
+.phase {
+  background: #fff;
+  border: 1px solid #c9cfda;
+  border-radius: 6px;
+  padding: 8px 14px;
+  margin: 10px 0;
+}
+a { color: #27465b; }

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gateway Field Kit - Live Demo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Gateway Field Kit</h1>
+<p class="sub">An FDE deployment kit for an enterprise AI gateway rollout: one OpenAI-compatible request shape routed across providers by config, per-customer virtual keys with budgets and a spend ledger, automatic failover, and a deterministic gate on the traffic.</p>
+<p class="honest">Honest limits, up front: every provider and every customer here is simulated. There are no real provider API keys and no live model calls anywhere in this kit; completions are deterministic stand-ins so routing, accounting, and failover can be verified exactly. Prices are stated reference prices for the simulated models, not live billing. This is a deployment-pattern prototype that sits next to LiteLLM's gateway concept; it is not a fork of LiteLLM and does not claim LiteLLM's scale.</p>
+<p><a href="https://github.com/Mandy8639/gateway-field-kit">Repository</a></p>
+</header>
+
+<main>
+<section>
+<h2>Customers and virtual keys</h2>
+<p>Each key belongs to one customer and one team, and carries its own allowed-model list, spend budget, and rate limit. Spend below is from the scripted run rendered on this page.</p>
+<div id="customers"></div>
+</section>
+
+<section>
+<h2>Model routing</h2>
+<p>Applications code against logical model names. The map below is config: switching a provider is a config edit, not a code change. Prices are per 1M tokens, input / output, for the simulated provider models.</p>
+<div id="routing"></div>
+</section>
+
+<section>
+<h2>Scripted deployment run</h2>
+<p>One continuous run of the kit: normal routing, a small budget running out, a PII hold and its operator approval, a provider outage with failover, an all-providers-down honest error, and a rate-limit block.</p>
+<table id="scenario-table">
+<thead><tr><th>Step</th><th>Key</th><th>Model</th><th>Outcome</th><th>Provider</th><th>Cost (USD)</th><th>Detail</th></tr></thead>
+<tbody></tbody>
+</table>
+</section>
+
+<section>
+<h2>Spend ledger</h2>
+<p>One entry per completed request. Blocked, held, and failed requests write nothing, so the ledger only records money that actually moved.</p>
+<table id="ledger-table">
+<thead><tr><th>#</th><th>Key</th><th>Team</th><th>Model</th><th>Served by</th><th>Prompt tokens</th><th>Completion tokens</th><th>Cost (USD)</th><th>Failover</th></tr></thead>
+<tbody></tbody>
+</table>
+</section>
+
+<section>
+<h2>Routing and fallback events</h2>
+<div id="routing-events"></div>
+</section>
+
+<section>
+<h2>Gate decisions</h2>
+<p>Every request is checked by plain rules in a fixed order: unknown key, unknown model, model allowlist, PII hold, budget, rate limit. Every decision is logged with its reason.</p>
+<table id="gate-table">
+<thead><tr><th>#</th><th>Decision</th><th>Reason</th><th>Key</th><th>Model</th><th>Detail</th></tr></thead>
+<tbody></tbody>
+</table>
+<div id="holds"></div>
+</section>
+
+<section>
+<h2>Deployment runbook</h2>
+<p>The field lifecycle this kit is built to support, from discovery to optimization.</p>
+<div id="runbook"></div>
+</section>
+
+<section>
+<h2>Frozen eval</h2>
+<p id="snapshot-note"></p>
+<div id="eval-summary" class="cards"></div>
+<table id="eval-table">
+<thead><tr><th>Case</th><th>Category</th><th>Verdict</th></tr></thead>
+<tbody></tbody>
+</table>
+</section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
